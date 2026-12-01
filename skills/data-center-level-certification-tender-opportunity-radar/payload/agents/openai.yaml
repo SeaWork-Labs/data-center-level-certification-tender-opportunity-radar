@@ -1,0 +1,19 @@
+display_name: "数据中心等级认证招投标商机雷达"
+display_name_en: "Data Center Level Certification Tender Radar"
+short_description: "发现数据中心等级认证采购商机，核验认证对象与范围、标准等级、发证机构、检测项目与验收要求"
+description: "查询以数据中心等级认证（对数据中心／机房基础设施的等级评定、认证审核与检测测评）为标的的招标公告、中标结果、采购意向与变更澄清，覆盖认证评定服务、认证咨询与整改辅导、检测测评与评估工具、认证整改建设配套。按类别、地区、时间、金额、采购人和企业筛选，输出清单、链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分认证评定、咨询辅导、测评工具、整改配套四类形态；公告仅写「等级认证」「等级评定」「等级保护」而未披露是数据中心等级认证还是等保测评、涉密分级保护、管理体系认证、实验室认可、绿色建筑评价、安全生产标准化或能效等级的，标「认证标的待核验」并列候选；标准与等级未披露具体口径的标「标准口径待核验」。认证范围、标准版本与等级、发证机构、检测项目、交付物、周期、验收与资质以公告原文为准，不预设标准等级，不承诺通过认证，不代为选型或投标。排除机房新建与机电工程、UPS 与精密空调采购、IDC 托管与带宽云资源、等保密评渗透测试、ISO 认证与实验室认可、绿色建筑评价、消防防雷检测、安全生产标准化、通用 IT 运维与灾备服务。"
+default_prompt: "使用 $data-center-level-certification-tender-opportunity-radar 查找数据中心等级认证采购商机，并依据公告核验认证对象与范围、采用标准与目标等级、发证机构、检测项目、商务口径及验收要求。"
+examples_zh:
+  - "查全国近30天数据中心等级认证服务的招标公告，先看第1页。"
+  - "核验这份数据中心等级认证项目是否写明认证对象与范围、采用标准与目标等级、发证机构、检测项目、商务口径及验收要求。"
+  - "分析近6个月数据中心等级认证公告的地区分布，区分认证评定服务、认证咨询辅导、检测测评工具、整改建设配套，说明样本范围与限制。"
+examples_en:
+  - "Find data center level certification tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this data center certification tender states the scope, standards and target level, certification body, test items, commercial terms and acceptance criteria."
+  - "Analyze the regional distribution of data center certification notices over the last six months, separating certification, consulting, testing tools and remediation, and state the sample limits."
+interface:
+  display_name: "数据中心等级认证招投标商机雷达"
+  short_description: "发现数据中心等级认证采购商机，核验认证对象与范围、标准等级、发证机构、检测项目与验收要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-center-level-certification-tender-opportunity-radar 查找并核验数据中心等级认证采购商机。"
